@@ -1,0 +1,15 @@
+Hello from TFTP Client!
+This is a test file for TFTP protocol.
+TFTP is simple but effective.
+
+Test content lines:
+Line 1: Lorem ipsum dolor sit amet.
+Line 2: Lorem ipsum dolor sit amet.
+Line 3: Lorem ipsum dolor sit amet.
+Line 4: Lorem ipsum dolor sit amet.
+Line 5: Lorem ipsum dolor sit amet.
+Line 6: Lorem ipsum dolor sit amet.
+Line 7: Lorem ipsum dolor sit amet.
+Line 8: Lorem ipsum dolor sit amet.
+Line 9: Lorem ipsum dolor sit amet.
+Line 10: Lorem ipsum dolor sit amet.
